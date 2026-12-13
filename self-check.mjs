@@ -101,7 +101,7 @@ function makeAgent(calls, { setRootThrows = false } = {}) {
   const calls = emptyCalls()
   const { ctx, listeners } = makeCtx({ preset: PRESET, services: { ptcRuntime: {} } })
   apply(ctx)
-  check('apply registers an agent/created listener', [...listeners.keys()], ['agent/created'])
+  check('apply registers agent/created and agent-preset/selected listeners', [...listeners.keys()], ['agent/created', 'agent-preset/selected'])
 
   let thrown = ''
   try {
