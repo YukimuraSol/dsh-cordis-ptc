@@ -1,0 +1,26 @@
+{
+  "name": "dsh-cordis-ptc",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "The Creator preset (cordis) presents PTC (via PtcToolRegistry on DSH 0.3.0+) and loses the workflow tool at agent creation. Every other preset, minimal above all, is returned from before a single call.",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.3.0-rc.1 <0.4.0"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.2.0",
+    "@deepseek-ai/dsh-tool-registry-ptc": ">=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-tools": ">=0.3.0-rc.1 <0.4.0-0"
+  }
+}

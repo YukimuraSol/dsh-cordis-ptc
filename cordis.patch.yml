@@ -1,0 +1,13 @@
+# dsh-cordis-ptc bundle layer.
+#
+# One row, no config. It waits for `ptcRuntime` at apply time instead of naming
+# it in the static inject list, so a profile that composes no PTC runtime keeps
+# this row active and silent (no listener, no calls, no error) rather than
+# leaving a permanently pending entry in the startup audit.
+#
+# Keep the row id 'cordis-ptc' stable: it is what the startup log and
+# plugin_manager report by name.
+
+- insert:
+    - id: cordis-ptc
+      name: dsh-cordis-ptc

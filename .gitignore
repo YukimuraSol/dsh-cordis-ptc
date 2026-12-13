@@ -1,0 +1,8 @@
+node_modules/
+*.bak-*
+cache/
+out/
+dist/
+accept_out/
+__pycache__/
+*.vsix
